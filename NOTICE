@@ -1,0 +1,9 @@
+waldb
+Copyright 2026 Christopher Noxon DeWitt
+
+Licensed under the Apache License, Version 2.0. See LICENSE for the full text.
+
+waldb is a write-ahead-log storage engine written for study. It depends only on
+the Go standard library and redistributes no third-party code.
+
+No trademark rights are granted by the Apache License 2.0.

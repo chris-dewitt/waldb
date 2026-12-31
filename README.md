@@ -35,3 +35,7 @@ These examples define the entire grammar. Only the integer and quoted string can
 The WAL is the only persistent copy. A Go map holds every row. Use one process at a time per file. No concurrency control, transactions, compaction or production-grade crash guarantees. A successful mutation has passed file Sync. A failed write may still replay. See [design](DESIGN.md) for recovery assumptions.
 
 TestRestart checks constraints and reopening. TestTornTail cuts the last frame at every byte boundary and verifies subsequent appends. TestCorruption flips a bit in each byte of a complete frame. BenchmarkSelect includes parsing and lookup on an open one-row table. BenchmarkReplay opens, rebuilds and closes a two-record file. Neither measures sustained write throughput.
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
